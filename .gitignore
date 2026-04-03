@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Editor
+.vscode/
+
+# Project artifacts
+data/
+models/*.pth
+
+# Local test assets
+test.jpg
