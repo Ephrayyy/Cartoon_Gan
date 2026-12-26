@@ -14,24 +14,7 @@ This project implements a simple image-to-image translation pipeline:
 - running inference on a test image
 - generating architecture and metrics visualizations
 
-The repository already includes:
-
-- a local dataset of `96` paired images in `data/raw` and `data/cartoon`
-- a trained generator checkpoint in `models/generator.pth`
-- training curves and multiple generated outputs in `outputs/`
-
-## Result
-
-Example output generated after training:
-
-![Generation result](outputs/result.png)
-
-Additional project visuals are already available:
-
-- dataset gallery: `outputs/dataset_creation_gallery.png`
-- generator architecture: `outputs/generator_architecture.png`
-- discriminator architecture: `outputs/discriminator_architecture.png`
-- metrics dashboard: `outputs/results_metrics_dashboard.png`
+The dataset (`96` image pairs), the trained weights and the generated images are not included in the repository. The scripts below create `models/` and `outputs/`.
 
 ## Model Architecture
 
@@ -81,8 +64,8 @@ The cartoon targets are prepared with OpenCV in `prepare_data.py`, using:
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/cartoon-gan.git
-cd cartoon-gan
+git clone https://github.com/Ephrayyy/Cartoon_Gan.git
+cd Cartoon_Gan
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -132,7 +115,7 @@ python build_report_visuals.py
 
 ## Observed Metrics
 
-Based on the latest training run included in the repository:
+Based on the latest training run:
 
 - `20` epochs
 - generator loss: `35.07 -> 16.97`
@@ -183,7 +166,4 @@ This project was built as a deep learning experiment focused on:
 
 ## Author
 
-You can replace this section with your own information:
-
-**Name / Alias**  
-GitHub: `Ephraïm KOSSONOU`
+[Ephraïm Kossonou](https://github.com/Ephrayyy)
